@@ -1,0 +1,28 @@
+{
+  "name": "ikaperukarate",
+  "version": "1.0.0",
+  "description": "pagina web para esceula de karate",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./styles.css --watch",
+    "start": "python -m http.server 8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ABblack88/ikaPerukarate.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ABblack88/ikaPerukarate/issues"
+  },
+  "homepage": "https://github.com/ABblack88/ikaPerukarate#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19"
+  }
+}

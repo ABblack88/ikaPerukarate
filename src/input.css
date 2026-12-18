@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap;
+      direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes whatsapp-oscillate {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      25% { transform: translateY(-5px) rotate(-4deg); }
+      75% { transform: translateY(-3px) rotate(4deg); }
+    }
+    .whatsapp-sphere {
+      animation: whatsapp-oscillate 2.8s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .whatsapp-sphere, .marquee-track { animation: none !important; }
+      [data-reveal], [data-pillar-bar] { opacity: 1 !important; transform: none !important; transition: none !important; }
+    }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 26s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes hero-fade-up {
+      0% { opacity: 0; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-animate-1 { animation: hero-fade-up 550ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .hero-animate-2 { animation: hero-fade-up 550ms cubic-bezier(0.2, 0, 0, 1) 110ms both; }
+    .hero-animate-3 { animation: hero-fade-up 550ms cubic-bezier(0.2, 0, 0, 1) 220ms both; }
+    .js-scroll-ready [data-reveal] {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 560ms cubic-bezier(0.2, 0, 0, 1), transform 560ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .js-scroll-ready [data-reveal="left"] {
+      transform: translateX(-28px);
+    }
+    .js-scroll-ready [data-reveal="right"] {
+      transform: translateX(28px);
+    }
+    .js-scroll-ready [data-reveal].is-visible {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+    .js-scroll-ready [data-pillar-bar] {
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 750ms cubic-bezier(0.2, 0, 0, 1) 180ms;
+    }
+    .js-scroll-ready [data-pillar-bar].is-visible {
+      transform: scaleX(1);
+    }
+    #scroll-progress {
+      transform: scaleX(0);
+      transform-origin: left;
+    }
