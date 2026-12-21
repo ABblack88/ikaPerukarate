@@ -1,2 +1,2 @@
 # ikaPerukarate
-pagina web para esceula de karate
+pagina web para escuela de karate
