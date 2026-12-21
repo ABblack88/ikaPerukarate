@@ -1,10 +1,4 @@
 (function () {
-      function trackGA(eventName, params) {
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', eventName, params || {});
-        }
-      }
-
       var btn = document.getElementById('mobile-menu-btn');
       var menu = document.getElementById('mobile-menu');
       if (btn && menu) {
@@ -20,15 +14,6 @@
         });
       }
 
-      document.querySelectorAll('a[href*="wa.me"]').forEach(function (link) {
-        link.addEventListener('click', function () {
-          trackGA('contact_whatsapp', {
-            event_category: 'conversion',
-            event_label: link.getAttribute('data-ga-event') || 'whatsapp_link'
-          });
-        });
-      });
-
       var form = document.getElementById('trial-form');
       var feedback = document.getElementById('form-feedback');
       if (form && feedback) {
@@ -42,10 +27,6 @@
             feedback.removeAttribute('hidden');
             return;
           }
-          trackGA('generate_lead', {
-            event_category: 'conversion',
-            event_label: programa
-          });
           feedback.textContent = '¡Gracias, ' + nombre + '! Abriendo WhatsApp para confirmar tu clase en ' + programa + '.';
           feedback.removeAttribute('hidden');
           var waText = encodeURIComponent('Hola IKA Perú, soy ' + nombre + ' (WhatsApp: ' + whatsapp + ') y quiero agendar mi 1° clase gratis en ' + programa + '.');

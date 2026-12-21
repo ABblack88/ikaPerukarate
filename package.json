@@ -4,6 +4,7 @@
   "description": "pagina web para esceula de karate",
   "main": "index.js",
   "scripts": {
+    "build": "npm run build:css",
     "build:css": "tailwindcss -i ./src/input.css -o ./styles.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./styles.css --watch",
     "start": "python -m http.server 8080"
